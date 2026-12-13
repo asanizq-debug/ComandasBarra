@@ -9,14 +9,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- MVVM de la UD01: [RelayCommand] (diapositiva 41) -->
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
-    <!-- La aplicación referencia a la biblioteca (diapositiva 12) -->
     <ProjectReference Include="..\ComponentesGC\ComponentesGC.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Las fotos y el logo van dentro del programa -->
     <Resource Include="Assets\**\*.jpg" />
     <Resource Include="Assets\logo.png" />
   </ItemGroup>
